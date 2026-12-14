@@ -35,13 +35,3 @@ Every script writes to `analyses/2026-12-11_clutch-reinforcement/output/`.
 ## Software
 
 R 4.5 with tidyverse, ape, phangorn, glmmTMB (with its `propto()` phylogenetic term) and lme4.
-
-## Main results so far (pooled over 25 trees; one-sided tests of the predicted direction)
-
-- **Sympatric minus allopatric clutch slope:** 0.63 (95% CI 0.003 to 1.26), p = 0.025.
-- **Pair age:** the sympatry effect is strong in young pairs (0.5 Myr: 1.23, 95% CI 0.33 to 2.12,
-  p = 0.004) and declines with age (p = 0.026); absent in old pairs.
-- **Range overlap (continuous):** in the predicted direction but not significant (p = 0.062).
-
-These results are being audited before publication (reproducibility rerun, data spot-checks,
-model diagnostics, a second fitting package and sensitivity analyses); figures will be rebuilt.
