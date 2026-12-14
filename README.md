@@ -1,11 +1,5 @@
 # Reinforcement and reproductive investment in birds
 
-Does selection against costly hybridisation (reinforcement) shape sexual signals more strongly in
-sister species that invest more in reproduction? If hybridising wastes more when clutches are
-large, then in **sympatric** sister pairs (ranges overlap) sexual dichromatism should rise with
-clutch size, while in **allopatric** pairs (no overlap) it should not. The effect should be
-strongest in **young** pairs, where hybridisation is still possible.
-
 ## Pipeline
 
 All scripts are in `analyses/2026-12-11_clutch-reinforcement/` and are run in order **from the
