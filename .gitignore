@@ -1,0 +1,16 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+
+# Raw third-party data: download from the sources listed in README.md
+Cooneyetal2017EcoLettersDataset2.csv
+Gonzalez_Voyer_2022.csv
+ECOL_96_269(1)/
+ECOL_96_269(1).zip
+Data_S1.zip
+tree-pruner-*/
+HackettStage2_*.zip
+*.pdf

@@ -1,0 +1,225 @@
+tree,converged,test,quantity,sign,estimate,se
+1,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.613667710947123,0.318327729271874
+1,TRUE,T1 main,"clutch slope, allopatric",NA,-0.516470604016974,0.326359084226879
+1,TRUE,T1 main,"clutch slope, sympatric",NA,0.0971971069301495,0.339908166849855
+1,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.833584219393333,0.540943478795469
+1,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.916444632109441,0.455008357212686
+1,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.22669070353559,0.454036194974839
+1,TRUE,T3 age,"sympatry effect, median age",1,0.414718937720399,0.333272280229127
+1,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.482613666517763,0.619749949361583
+2,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.603730896398684,0.313775818205169
+2,TRUE,T1 main,"clutch slope, allopatric",NA,-0.515568985377059,0.32273953809014
+2,TRUE,T1 main,"clutch slope, sympatric",NA,0.0881619110216251,0.33920748979245
+2,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.771179020867896,0.537436931093984
+2,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.920357991675271,0.447451129199771
+2,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.20993009698386,0.445367147374619
+2,TRUE,T3 age,"sympatry effect, median age",1,0.394491086814123,0.328615640093736
+2,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.506673265690646,0.611361661397732
+3,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.61377256257147506,0.3157230529042
+3,TRUE,T1 main,"clutch slope, allopatric",NA,-0.560231995493323,0.328862632411849
+3,TRUE,T1 main,"clutch slope, sympatric",NA,0.0535405670781517,0.343283813773629
+3,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.803730532250767,0.538764028931501
+3,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.925082952510393,0.45367885629296
+3,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.23210522323097,0.451596341651237
+3,TRUE,T3 age,"sympatry effect, median age",1,0.41247988836874,0.33039278397778
+3,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.493310888103774,0.616686844281396
+4,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.634832755078854,0.318436451701563
+4,TRUE,T1 main,"clutch slope, allopatric",NA,-0.536547582489949,0.327460636716737
+4,TRUE,T1 main,"clutch slope, sympatric",NA,0.0982851725889051,0.342858458088862
+4,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.829991476078121,0.544650764428035
+4,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.919938407935691,0.453465014766447
+4,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.25307634193256,0.454015609584522
+4,TRUE,T3 age,"sympatry effect, median age",1,0.438009083790165,0.332736176165276
+4,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.462744435199363,0.617088698875865
+5,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.632314744812754,0.320846115884523
+5,TRUE,T1 main,"clutch slope, allopatric",NA,-0.478634838150111,0.319899636138691
+5,TRUE,T1 main,"clutch slope, sympatric",NA,0.153679906662642,0.34135792328887
+5,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.895905792657998,0.547365996522645
+5,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.92241756171312,0.459873860906284
+5,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.25160632080834,0.461033704712236
+5,TRUE,T3 age,"sympatry effect, median age",1,0.434342527490925,0.334551373221045
+5,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.468838443673522,0.622045943652458
+6,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.669708484380594,0.322055258750076
+6,TRUE,T1 main,"clutch slope, allopatric",NA,-0.544580897806828,0.329911607043118
+6,TRUE,T1 main,"clutch slope, sympatric",NA,0.125127586573766,0.347252190116497
+6,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.92195311839587,0.550505333993041
+6,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.864795377241876,0.456842628716783
+6,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.24226777080629,0.456388712048984
+6,TRUE,T3 age,"sympatry effect, median age",1,0.476057347475394,0.337647346763704
+6,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.37070312315706,0.625265401236709
+7,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.627418566539537,0.319895404753554
+7,TRUE,T1 main,"clutch slope, allopatric",NA,-0.522452280271018,0.32430356072223
+7,TRUE,T1 main,"clutch slope, sympatric",NA,0.10496628626852,0.343439615835029
+7,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.812706148078882,0.548943868117916
+7,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.854633962597384,0.454338020382459
+7,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.20636090568343,0.459147622743263
+7,TRUE,T3 age,"sympatry effect, median age",1,0.449153515927054,0.334047676343858
+7,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.387657451651737,0.615554767055149
+8,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.652925924184259,0.319606346413006
+8,TRUE,T1 main,"clutch slope, allopatric",NA,-0.622001032945871,0.332222784997731
+8,TRUE,T1 main,"clutch slope, sympatric",NA,0.0309248912383887,0.34660142865867
+8,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.904156142771898,0.546626416800965
+8,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.870561249976348,0.454076450802148
+8,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.22781027136239,0.453061219750185
+8,TRUE,T3 age,"sympatry effect, median age",1,0.456491273326989,0.335157268340392
+8,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.395914825437543,0.621427894518291
+9,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.5767717366247,0.323842283597155
+9,TRUE,T1 main,"clutch slope, allopatric",NA,-0.556502579178378,0.323900825323234
+9,TRUE,T1 main,"clutch slope, sympatric",NA,0.0202691574463223,0.343267943694466
+9,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.770367481944447,0.552714211663038
+9,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.901827323612366,0.462786601717901
+9,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.19180801940366,0.46610331217907103
+9,TRUE,T3 age,"sympatry effect, median age",1,0.392787217974082,0.337294340291277
+9,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.490232914958048,0.624927390000589
+10,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.640202258649997,0.323030665416089
+10,TRUE,T1 main,"clutch slope, allopatric",NA,-0.545915369762126,0.3281790959082
+10,TRUE,T1 main,"clutch slope, sympatric",NA,0.0942868888878713,0.345762224336702
+10,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.820844461124377,0.551591776189569
+10,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.841893364607425,0.45874886620503
+10,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.21353702380033,0.462645895374811
+10,TRUE,T3 age,"sympatry effect, median age",1,0.467617829189621,0.336679434692574
+10,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.35671823966281,0.621622983978766
+11,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.616588844283064,0.3227347646984
+11,TRUE,T1 main,"clutch slope, allopatric",NA,-0.542159520519874,0.331187379077679
+11,TRUE,T1 main,"clutch slope, sympatric",NA,0.0744293237631903,0.345397795883878
+11,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.811045411942104,0.550140333952141
+11,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.823478207093866,0.461553114543158
+11,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.17639467857747,0.463126146009547
+11,TRUE,T3 age,"sympatry effect, median age",1,0.446791350130584,0.337470245849075
+11,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.359513600779607,0.625906697551969
+12,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.64953514265456,0.317175056613239
+12,TRUE,T1 main,"clutch slope, allopatric",NA,-0.524223687225305,0.322715033556402
+12,TRUE,T1 main,"clutch slope, sympatric",NA,0.125311455429255,0.340682409234642
+12,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.849891832202443,0.540763595210469
+12,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.920402487692341,0.453133623073026
+12,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.26098101011787,0.451139084504122
+12,TRUE,T3 age,"sympatry effect, median age",1,0.445502576388556,0.331808350099791
+12,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.455705344189479,0.61792331487797
+13,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.631642811196614,0.310981778436224
+13,TRUE,T1 main,"clutch slope, allopatric",NA,-0.52642100095377,0.326247544040705
+13,TRUE,T1 main,"clutch slope, sympatric",NA,0.105221810242844,0.339757675731418
+13,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.814261918972427,0.533351593805336
+13,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.87758072588704406,0.444638812939681
+13,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.19638784742974,0.440315394964095
+13,TRUE,T3 age,"sympatry effect, median age",1,0.418849579783708,0.326528605258895
+13,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.44042960697615,0.609300885552046
+14,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.651170751871398,0.315083407170908
+14,TRUE,T1 main,"clutch slope, allopatric",NA,-0.530072880097417,0.325170782612231
+14,TRUE,T1 main,"clutch slope, sympatric",NA,0.121097871773981,0.34215540596258
+14,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.855824590100648,0.538674130299651
+14,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.907568183055633,0.451271485310774
+14,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.25511052504122,0.44776200692381
+14,TRUE,T3 age,"sympatry effect, median age",1,0.451003310732871,0.330366084230786
+14,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.437637958680722,0.616520812768719
+15,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.645253641940606,0.320208119741431
+15,TRUE,T1 main,"clutch slope, allopatric",NA,-0.491743291276664,0.32767423794259
+15,TRUE,T1 main,"clutch slope, sympatric",NA,0.153510350663942,0.341570661166443
+15,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.890060019855874,0.546456939354126
+15,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.875582295614867,0.455834285811956
+15,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.23335374912267,0.457077945035558
+15,TRUE,T3 age,"sympatry effect, median age",1,0.457586094670394,0.334675110110039
+15,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.399736338153993,0.619978774195799
+16,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.650628737325594,0.320278147510394
+16,TRUE,T1 main,"clutch slope, allopatric",NA,-0.554687354705056,0.327381318830006
+16,TRUE,T1 main,"clutch slope, sympatric",NA,0.0959413826205383,0.34523117902411
+16,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.878025160021473,0.54670878085174
+16,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.916644879732406,0.458053635949421
+16,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.27230652582207,0.457867594896712
+16,TRUE,T3 age,"sympatry effect, median age",1,0.46015734021487,0.335278987831911
+16,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.437371335574929,0.623001590997895
+17,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.59867041725525,0.322209094586277
+17,TRUE,T1 main,"clutch slope, allopatric",NA,-0.505815469433073,0.323530775286278
+17,TRUE,T1 main,"clutch slope, sympatric",NA,0.0928549478221764,0.342318185542784
+17,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.785017781530561,0.549463032982141
+17,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.877316100906403,0.457741526260136
+17,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.19819676045506,0.461897862000306
+17,TRUE,T3 age,"sympatry effect, median age",1,0.420892951067915,0.336012929545277
+17,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.438127129342573,0.620120603220042
+18,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.621280905649583,0.324661973344465
+18,TRUE,T1 main,"clutch slope, allopatric",NA,-0.569234696843257,0.327388350313362
+18,TRUE,T1 main,"clutch slope, sympatric",NA,0.0520462088063252,0.342705670983781
+18,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.848586934488856,0.55310773633174
+18,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.85827346212482,0.460726609400289
+18,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.21409891865293,0.466283395842309
+18,TRUE,T3 age,"sympatry effect, median age",1,0.453666925080425,0.338043921486024
+18,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.386707641950698,0.622848319214266
+19,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.633250655417886,0.328369639476225
+19,TRUE,T1 main,"clutch slope, allopatric",NA,-0.532730605799373,0.327496381210614
+19,TRUE,T1 main,"clutch slope, sympatric",NA,0.100520049618513,0.343700950108051
+19,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.876759554167028,0.558862512992363
+19,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.889054249758682,0.466662142546198
+19,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.24348557439026,0.47379944743753
+19,TRUE,T3 age,"sympatry effect, median age",1,0.455781741786169,0.341052375550998
+19,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.414731693824956,0.628080437553528
+20,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.692304504853449,0.314799326341759
+20,TRUE,T1 main,"clutch slope, allopatric",NA,-0.497214603858866,0.332196196638353
+20,TRUE,T1 main,"clutch slope, sympatric",NA,0.195089900994583,0.346353263381534
+20,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.919971781324531,0.53531460192518
+20,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.868563914589203,0.450592473193494
+20,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.25856559658858,0.445157721037963
+20,TRUE,T3 age,"sympatry effect, median age",1,0.489016241676624,0.332903016790352
+20,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.36143417520415,0.620557553527164
+21,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.62647095839728,0.317408463131503
+21,TRUE,T1 main,"clutch slope, allopatric",NA,-0.565269076663974,0.326540508351096
+21,TRUE,T1 main,"clutch slope, sympatric",NA,0.0612018817333053,0.341539713696095
+21,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.859297238401594,0.542762114574684
+21,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.933105647851082,0.454098946856005
+21,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.2618324359759,0.452141817395545
+21,TRUE,T3 age,"sympatry effect, median age",1,0.435098977093806,0.331502673498158
+21,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.478547185127981,0.618062134870847
+22,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.654999868110782,0.315021142167861
+22,TRUE,T1 main,"clutch slope, allopatric",NA,-0.493752408915475,0.32581022465915
+22,TRUE,T1 main,"clutch slope, sympatric",NA,0.161247459195307,0.341105283391349
+22,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.839617663909323,0.53748892120127
+22,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.886090962555618,0.450642669790683
+22,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.23913428935062,0.447308129006763
+22,TRUE,T3 age,"sympatry effect, median age",1,0.45405593509905,0.330713238150862
+22,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.413556011289633,0.616436742214669
+23,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.62675253877215,0.310357327992872
+23,TRUE,T1 main,"clutch slope, allopatric",NA,-0.572824386051527,0.326064484945094
+23,TRUE,T1 main,"clutch slope, sympatric",NA,0.0539281527206231,0.341375552847727
+23,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.794688047902914,0.534783308107023
+23,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.888306413899494,0.443754232512437
+23,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.20421139741065,0.438171533736021
+23,TRUE,T3 age,"sympatry effect, median age",1,0.417170148864388,0.326592543848366
+23,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.452611046657641,0.609902989940543
+24,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.585131808281156,0.325264927332172
+24,TRUE,T1 main,"clutch slope, allopatric",NA,-0.505314071562484,0.325077324717092
+24,TRUE,T1 main,"clutch slope, sympatric",NA,0.0798177367186722,0.342692891766677
+24,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.791495367800692,0.552055732756594
+24,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.904299019945719,0.465094962104701
+24,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.21218798473038,0.470199375906324
+24,TRUE,T3 age,"sympatry effect, median age",1,0.410977255436055,0.338348084793404
+24,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.474463027748457,0.625864426127535
+25,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.623327837535649,0.322041699514428
+25,TRUE,T1 main,"clutch slope, allopatric",NA,-0.572642151714139,0.329010314605569
+25,TRUE,T1 main,"clutch slope, sympatric",NA,0.0506856858215098,0.344488059554955
+25,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.838130914093917,0.549696048535671
+25,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.880833790464226,0.458609635001571
+25,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.2137879164111,0.460022574697346
+25,TRUE,T3 age,"sympatry effect, median age",1,0.433367427083037,0.336267542243116
+25,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.429096983100607,0.623115788524832
+26,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.670583881683557,0.318358818757313
+26,TRUE,T1 main,"clutch slope, allopatric",NA,-0.570057536964139,0.328948835544847
+26,TRUE,T1 main,"clutch slope, sympatric",NA,0.100526344719418,0.343758137622973
+26,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.8873008474427,0.54432707247124
+26,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.846925514458681,0.453297023881813
+26,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.23116750617352,0.451049145033981
+26,TRUE,T3 age,"sympatry effect, median age",1,0.480789816791374,0.333726478115439
+26,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.348473458760441,0.620384357192319
+27,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.674457775746242,0.317294010597627
+27,TRUE,T1 main,"clutch slope, allopatric",NA,-0.453890545870162,0.328056692749796
+27,TRUE,T1 main,"clutch slope, sympatric",NA,0.22056722987608,0.343484822832962
+27,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.874653757177448,0.540125706023669
+27,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.903307401157342,0.455027127605648
+27,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.27772397417287,0.452094871583802
+27,TRUE,T3 age,"sympatry effect, median age",1,0.477391821096257,0.333142581293843
+27,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.407077523049922,0.621195029946407
+28,TRUE,T1 main,sympatric minus allopatric clutch slope,1,0.649707471820608,0.314737304873408
+28,TRUE,T1 main,"clutch slope, allopatric",NA,-0.573920444345794,0.328814345519154
+28,TRUE,T1 main,"clutch slope, sympatric",NA,0.0757870274748144,0.344879017424313
+28,TRUE,T2 overlap,"change in clutch slope, overlap 0 to 1",1,0.864811017304714,0.538674812092404
+28,TRUE,T3 age,change in sympatry effect per log(1+Myr),-1,-0.939799219169293,0.453456498997263
+28,TRUE,T3 age,"sympatry effect, young pairs (10th pct)",1,1.26349264274105,0.446322322059589
+28,TRUE,T3 age,"sympatry effect, median age",1,0.430828666365111,0.330557806227327
+28,TRUE,T3 age,"sympatry effect, old pairs (90th pct)",1,-0.48937147584868,0.620803827388738

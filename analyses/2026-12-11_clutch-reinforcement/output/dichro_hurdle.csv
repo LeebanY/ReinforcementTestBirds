@@ -1,0 +1,25 @@
+model,term,estimate,se,p,part
+pair,biogAllopatric:lc_pair,0.043749198090395305,1.245142171513678,0.9719713703619413,1 dichromatic at all (zero part: negative = MORE likely dichromatic)
+pair,biogSympatric:lc_pair,-3.609628550234964,2.3367425654997414,0.12241239223203043,1 dichromatic at all (zero part: negative = MORE likely dichromatic)
+pair,biogAllopatric:lc_dev,-6.769846935650391,2.4745647744743384,0.0062233983240965445,1 dichromatic at all (zero part: negative = MORE likely dichromatic)
+pair,biogSympatric:lc_dev,-4.511084586042981,2.3511857118103072,0.05502960632519949,1 dichromatic at all (zero part: negative = MORE likely dichromatic)
+pair,biogAllopatric:lc_pair,0.038790351475090835,0.10814407116726488,0.7198259406197037,"2 how strongly, if dichromatic"
+pair,biogSympatric:lc_pair,0.1711981146620049,0.11615472266962373,0.14051392207439156,"2 how strongly, if dichromatic"
+pair,biogAllopatric:lc_dev,-0.39252246823315873,0.36376913019266743,0.28056863925597064,"2 how strongly, if dichromatic"
+pair,biogSympatric:lc_dev,-0.11181646433819409,0.32206818703560264,0.7284541564897616,"2 how strongly, if dichromatic"
+pair + family,biogAllopatric:lc_pair,-0.47333463027513584,1.3951086776263648,0.7343976425315244,1 dichromatic at all (zero part: negative = MORE likely dichromatic)
+pair + family,biogSympatric:lc_pair,-3.3791932010712684,1.5988776599165082,0.034559852422837135,1 dichromatic at all (zero part: negative = MORE likely dichromatic)
+pair + family,biogAllopatric:lc_dev,-4.078354048818921,1.7684573778877817,0.0211014289788185,1 dichromatic at all (zero part: negative = MORE likely dichromatic)
+pair + family,biogSympatric:lc_dev,-3.373689949996151,1.9101683920577552,0.07736664401917624,1 dichromatic at all (zero part: negative = MORE likely dichromatic)
+pair + family,biogAllopatric:lc_pair,-0.03543896788996371,0.10287251839841892,0.7304747889871666,"2 how strongly, if dichromatic"
+pair + family,biogSympatric:lc_pair,-0.06056581192826065,0.11416262294343231,0.5957498844244955,"2 how strongly, if dichromatic"
+pair + family,biogAllopatric:lc_dev,-0.3240930061291996,0.35509324900563616,0.3614012361638722,"2 how strongly, if dichromatic"
+pair + family,biogSympatric:lc_dev,-0.09581265981837425,0.3241947401420911,0.7675810558695856,"2 how strongly, if dichromatic"
+"pair + family, female-biased species dropped",biogAllopatric:lc_pair,-0.5449696991451284,1.5418745622133356,0.7237539581253949,1 dichromatic at all (zero part: negative = MORE likely dichromatic)
+"pair + family, female-biased species dropped",biogSympatric:lc_pair,-4.028944782982721,1.8046050951253623,0.025575939523086386,1 dichromatic at all (zero part: negative = MORE likely dichromatic)
+"pair + family, female-biased species dropped",biogAllopatric:lc_dev,-3.551689102862813,1.9111082690394205,0.06310588439385607,1 dichromatic at all (zero part: negative = MORE likely dichromatic)
+"pair + family, female-biased species dropped",biogSympatric:lc_dev,-3.6516637931984843,2.0536654708990074,0.07538413664498896,1 dichromatic at all (zero part: negative = MORE likely dichromatic)
+"pair + family, female-biased species dropped",biogAllopatric:lc_pair,-0.035447110949929285,0.10287188367463275,0.7304136719014689,"2 how strongly, if dichromatic"
+"pair + family, female-biased species dropped",biogSympatric:lc_pair,-0.060573664764422996,0.11416294385940134,0.595703240241906,"2 how strongly, if dichromatic"
+"pair + family, female-biased species dropped",biogAllopatric:lc_dev,-0.3240923683312034,0.3550930824523675,0.3614019558691997,"2 how strongly, if dichromatic"
+"pair + family, female-biased species dropped",biogSympatric:lc_dev,-0.09581285997768434,0.32419473302685947,0.7675805793484802,"2 how strongly, if dichromatic"
